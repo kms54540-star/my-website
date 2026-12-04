@@ -167,3 +167,44 @@ flex-wrap: wrap;
 width: 100%;
 }
 }
+
+/* Responsive design for tablets and phones */
+
+* {
+box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 768px) {
+   body {
+       width: 100%;
+       margin: 0;
+   }
+
+   h1 {
+       font-size: 2rem;
+   }
+
+   h2 {
+       font-size: 1.5rem;
+   }
+
+   img {
+       max-width: 100%;
+       height: auto;
+   }
+}
+
+@media screen and (max-width: 480px) {
+    body {
+         font-size: 14px;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+}
