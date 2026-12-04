@@ -14,3 +14,8 @@ currentTip = (currentTip + 1) % tips.length;
 document.getElementById("hairTip").textContent =
 tips[currentTip];
 }
+
+function showTip() {
+    document.getElementById("extraTip").innerHTML =
+    "Deep condition your curls regularly to keep them soft and healthy!";
+}
